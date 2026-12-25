@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,1084 +5,979 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Miss. Sky Knight | Portfolio</title>
 <style>
-  :root {
-    --bg-black: #0a0a0b;
-    --bg-surface: #111113;
-    --bg-card: #161619;
-    --primary-red: #c1121f;
-    --soft-red: #8b1e22;
-    --silver-bright: #e2e2e2;
-    --silver-accent: #c0c0c0;
-    --silver-muted: #9a9a9e;
-    --border-silver: rgba(192, 192, 192, 0.22);
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    background-color: var(--bg-black);
-  }
-
-  body {
-    margin: 0;
-    padding: 0;
-    background-color: var(--bg-black);
-    background-image:
-      radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0),
-      radial-gradient(rgba(192, 192, 192, 0.03) 1px, transparent 0),
-      linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.35) 100%);
-    background-size: 24px 24px, 13px 13px, 100% 100%;
-    background-position: 0 0, 6px 7px, 0 0;
-    color: var(--silver-bright);
-  }
-
-  .portfolio-container {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
-    line-height: 1.6 !important;
-    color: var(--silver-bright) !important;
-    background-color: transparent !important;
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 30px 20px 60px;
-    display: block !important;
-  }
-
-  .custom-top-nav {
-    position: sticky;
-    top: 0;
-    left: 0;
-    right: 0;
-    background-color: rgba(10, 10, 11, 0.92);
-    border-bottom: 1px solid var(--border-silver);
-    border-top: 2px solid var(--primary-red);
-    z-index: 9999;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(8px);
-  }
-
-  .nav-container {
-    max-width: 1080px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    padding: 10px 16px;
-    gap: 4px;
-  }
-
-  .nav-container a {
-    color: var(--silver-accent) !important;
-    text-decoration: none !important;
-    font-weight: 600;
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    padding: 6px 12px;
-    letter-spacing: 0.8px;
-    border-radius: 4px;
-    transition: all 0.25s ease;
-  }
-
-  .nav-container a:hover {
-    color: #ffffff !important;
-    background-color: var(--primary-red);
-  }
-
-  .portfolio-container header {
-    background:
-      radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
-      linear-gradient(135deg, #121214 0%, #22080a 100%);
-    background-size: 18px 18px, 100% 100%;
-    padding: 40px;
-    border-radius: 10px;
-    margin-bottom: 32px;
-    border: 1px solid var(--border-silver);
-    border-left: 5px solid var(--primary-red);
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
-    scroll-margin-top: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-  }
-
-  .hero-text {
-    flex: 1;
-  }
-
-  .hero-photo-frame {
-    width: 190px;
-    height: 230px;
-    flex-shrink: 0;
-    border-radius: 8px;
-    border: 2px solid var(--silver-accent);
-    background-color: #0e0e0e;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
-  }
-
-  .hero-photo-frame img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .portfolio-container h1 {
-    margin: 0 0 10px 0;
-    font-size: 2.9rem;
-    color: #ffffff;
-    letter-spacing: 0.6px;
-  }
-
-  .portfolio-container .subtitle {
-    font-size: 1.25rem;
-    color: var(--primary-red);
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
-
-  .hero-location {
-    font-size: 0.95rem;
-    color: var(--silver-accent);
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-  }
-
-  .portfolio-container p {
-    margin: 6px 0;
-    font-size: 0.98rem;
-    color: var(--silver-muted);
-  }
-
-  .portfolio-container a {
-    color: var(--silver-bright);
-    text-decoration: underline;
-    text-decoration-color: var(--primary-red);
-  }
-
-  .portfolio-container a:hover {
-    color: #ffffff;
-  }
-
-  .portfolio-container section {
-    background-color: var(--bg-surface);
-    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
-    background-size: 20px 20px;
-    padding: 32px;
-    border-radius: 10px;
-    margin-bottom: 30px;
-    border: 1px solid var(--border-silver);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
-    scroll-margin-top: 80px;
-  }
-
-  .portfolio-container h2 {
-    color: #ffffff;
-    border-bottom: 1px solid var(--border-silver);
-    padding-bottom: 12px;
-    margin-top: 0;
-    margin-bottom: 20px;
-    text-transform: uppercase;
-    font-size: 1.3rem;
-    letter-spacing: 1.4px;
-    position: relative;
-  }
-
-  .portfolio-container h2::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -1px;
-    width: 70px;
-    height: 3px;
-    background-color: var(--primary-red);
-  }
-
-  .portfolio-container h3 {
-    color: var(--silver-bright);
-    margin-top: 24px;
-    margin-bottom: 4px;
-    font-size: 1.18rem;
-  }
-
-  .portfolio-container .meta {
-    font-style: italic;
-    color: var(--silver-accent);
-    margin-bottom: 12px;
-    font-size: 0.9rem;
-  }
-
-  .portfolio-container ul {
-    padding-left: 20px;
-    margin-bottom: 16px;
-    color: var(--silver-muted);
-  }
-
-  .portfolio-container li {
-    margin-bottom: 7px;
-  }
-
-  .portfolio-container .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-    margin-top: 15px;
-  }
-
-  .portfolio-container .skills-category {
-    background-color: var(--bg-card);
-    padding: 18px;
-    border-radius: 6px;
-    border: 1px solid var(--border-silver);
-    border-top: 3px solid var(--primary-red);
-  }
-
-  .portfolio-container .skills-category h4 {
-    margin: 0 0 8px 0;
-    color: #ffffff;
-    font-size: 0.95rem;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-  }
-
-  .portfolio-container .skills-category p {
-    margin: 0;
-    font-size: 0.9rem;
-    color: var(--silver-muted);
-  }
-
-  .portfolio-container .grid-2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-  }
-
-  .portfolio-container .project-block {
-    background-color: var(--bg-card);
-    padding: 22px;
-    border-radius: 6px;
-    margin-bottom: 18px;
-    border: 1px solid var(--border-silver);
-    border-left: 3px solid var(--silver-accent);
-  }
-
-  .portfolio-container .project-skills {
-    font-size: 0.85rem;
-    color: var(--primary-red);
-    font-weight: 600;
-    margin-top: 10px;
-    letter-spacing: 0.3px;
-  }
-
-  .role-block {
-    padding-bottom: 16px;
-    border-bottom: 1px solid rgba(192, 192, 192, 0.12);
-    margin-bottom: 18px;
-  }
-
-  .role-block:last-child {
-    border-bottom: none;
-    margin-bottom: 0;
-    padding-bottom: 0;
-  }
-
-  .link-card-layout {
-    display: flex;
-    gap: 24px;
-    background-color: var(--bg-card);
-    padding: 22px;
-    border-radius: 6px;
-    border: 1px solid var(--border-silver);
-    align-items: center;
-  }
-
-  .link-card-img {
-    width: 150px;
-    height: auto;
-    border-radius: 4px;
-    border: 1px solid var(--silver-accent);
-    flex-shrink: 0;
-  }
-
-  .link-card-btn {
-    display: inline-block;
-    background-color: var(--primary-red);
-    color: #ffffff !important;
-    text-decoration: none !important;
-    padding: 10px 20px;
-    border-radius: 4px;
-    font-weight: 600;
-    margin-top: 12px;
-    letter-spacing: 0.4px;
-    border: 1px solid transparent;
-    transition: all 0.25s ease;
-  }
-
-  .link-card-btn:hover {
-    background-color: transparent;
-    border-color: var(--silver-accent);
-    color: var(--silver-bright) !important;
-  }
-
-  .social-media-container {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .social-icon-row {
-    display: flex;
-    align-items: center;
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-silver);
-    padding: 16px 22px;
-    border-radius: 6px;
-    gap: 22px;
-  }
-
-  .social-icon-row div {
-    flex-grow: 1;
-  }
-
-  .social-icon-row h3 {
-    margin: 0 0 4px 0 !important;
-    color: #ffffff;
-  }
-
-  .droplet-wrapper {
-    width: 60px;
-    height: 60px;
-    flex-shrink: 0;
-    border-radius: 0 50% 50% 50%;
-    border: 2px solid var(--silver-accent);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    overflow: hidden;
-  }
-
-  .linkedin-droplet {
-    background: linear-gradient(135deg, #0077b5, #004471);
-  }
-
-  .linkedin-droplet::before {
-    content: "in";
-    color: #ffffff;
-    font-family: sans-serif;
-    font-weight: bold;
-    font-size: 24px;
-    position: relative;
-    top: -1px;
-  }
-
-  .youtube-droplet {
-    background: linear-gradient(135deg, #ff0000, #990000);
-  }
-
-  .youtube-play-shape {
-    width: 0;
-    height: 0;
-    border-top: 9px solid transparent;
-    border-bottom: 9px solid transparent;
-    border-left: 16px solid #ffffff;
-    margin-left: 4px;
-  }
-
-  .instagram-droplet {
-    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
-  }
-
-  .instagram-camera-shape {
-    width: 22px;
-    height: 22px;
-    border: 2.5px solid #ffffff;
-    border-radius: 6px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .instagram-camera-shape::after {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border: 2.5px solid #ffffff;
-    border-radius: 50%;
-  }
-
-  .instagram-camera-shape::before {
-    content: "";
-    position: absolute;
-    top: 2px;
-    right: 2px;
-    width: 2.5px;
-    height: 2.5px;
-    background-color: #ffffff;
-    border-radius: 50%;
-  }
-
-  .achievements-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-    gap: 20px;
-    margin-top: 15px;
-  }
-
-  .achievement-card {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-silver);
-    border-radius: 6px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .achievement-img-wrapper {
-    width: 100%;
-    height: 230px;
-    overflow: hidden;
-    background-color: #090909;
-    border-bottom: 1px solid var(--border-silver);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .achievement-img-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.3s ease;
-  }
-
-  .achievement-card:hover .achievement-img-wrapper img {
-    transform: scale(1.03);
-  }
-
-  .achievement-content {
-    padding: 16px;
-    flex-grow: 1;
-  }
-
-  .proposals-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-    gap: 18px;
-    margin-top: 18px;
-  }
-
-  .proposal-card {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-silver);
-    border-top: 3px solid var(--primary-red);
-    border-radius: 6px;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 160px;
-    transition: border-color 0.25s ease, transform 0.25s ease;
-  }
-
-  .proposal-card:hover {
-    border-color: var(--silver-bright);
-    transform: translateY(-2px);
-  }
-
-  .proposal-num {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--silver-accent);
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-    display: block;
-  }
-
-  .proposal-card h4 {
-    margin: 0 0 8px 0;
-    font-size: 1.08rem;
-    color: #ffffff;
-  }
-
-  .proposal-card p {
-    margin: 0;
-    font-size: 0.92rem;
-    color: var(--silver-muted);
-  }
-
-  .proposal-sub-block {
-    margin-top: 18px;
-    padding: 22px;
-    background-color: var(--bg-card);
-    border-radius: 6px;
-    border: 1px solid var(--border-silver);
-  }
-
-  @media (max-width: 768px) {
-    .portfolio-container header {
-      flex-direction: column-reverse;
-      text-align: center;
-      padding: 28px 20px;
+    :root {
+        --bg-dark: #09090b;
+        --bg-card: #121215;
+        --bg-elevated: #17171b;
+        --primary-red: #a82329;
+        --soft-red: #8b1e22;
+        --text-main: #e4e4e8;
+        --text-muted: #a6a6ae;
+        --silver-accent: #c0c0c0;
+        --border-color: rgba(192, 192, 192, 0.2);
     }
 
-    .hero-photo-frame {
-      width: 160px;
-      height: 195px;
+    * {
+        box-sizing: border-box;
     }
 
-    .portfolio-container h1 {
-      font-size: 2.2rem;
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--bg-dark);
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg-dark);
+        /* Subtle matte-black woven/grain texture */
+        background-image:
+            radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+            radial-gradient(rgba(192, 192, 192, 0.025) 1px, transparent 0),
+            repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.012) 0px, rgba(255, 255, 255, 0.012) 1px, transparent 1px, transparent 6px),
+            linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.45) 100%);
+        background-size: 22px 22px, 11px 11px, 12px 12px, 100% 100%;
+        background-position: 0 0, 5px 6px, 0 0, 0 0;
+        color: var(--text-main);
+        overflow-x: hidden;
+    }
+
+    /* Target only our container to prevent platform compilation errors */
+    .portfolio-container {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+        line-height: 1.6 !important;
+        color: var(--text-main) !important;
+        background-color: transparent !important;
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+        display: block !important;
+    }
+
+    /* Custom Sticky Top Menu Navigation */
+    .custom-top-nav {
+        position: sticky;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(12, 12, 15, 0.94);
+        border-bottom: 2px solid var(--soft-red);
+        z-index: 9999;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(8px);
+    }
+
+    .nav-container {
+        max-width: 1040px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px 16px;
+        gap: 4px;
     }
 
     .nav-container a {
-      font-size: 0.72rem;
-      padding: 5px 8px;
+        color: var(--text-main) !important;
+        text-decoration: none !important;
+        font-weight: 600;
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        padding: 6px 11px;
+        letter-spacing: 0.5px;
+        border-radius: 4px;
+        transition: all 0.25s ease;
+        white-space: nowrap;
     }
 
-    .portfolio-container .grid-2,
+    .nav-container a:hover {
+        color: #ffffff !important;
+        background-color: var(--primary-red);
+    }
+
+    .portfolio-container header {
+        background:
+            radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0),
+            linear-gradient(135deg, #131317 0%, #290a0b 100%);
+        background-size: 18px 18px, 100% 100%;
+        padding: 36px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+        border: 1px solid var(--border-color);
+        border-bottom: 4px solid var(--soft-red);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+        scroll-margin-top: 84px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+    }
+
+    .hero-text {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .hero-photo-frame {
+        width: 175px;
+        height: 215px;
+        flex-shrink: 0;
+        border-radius: 8px;
+        border: 2px solid var(--silver-accent);
+        background-color: #0b0b0d;
+        overflow: hidden;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-photo-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .portfolio-container h1 {
+        margin: 0 0 10px 0;
+        font-size: 2.75rem;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+    }
+
+    .portfolio-container .subtitle {
+        font-size: 1.25rem;
+        color: var(--primary-red);
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+
+    .portfolio-container p {
+        margin: 5px 0;
+        font-size: 1rem;
+        color: var(--text-muted);
+    }
+
+    .portfolio-container a {
+        color: var(--text-main);
+        text-decoration: underline;
+        text-decoration-color: var(--primary-red);
+    }
+
+    .portfolio-container a:hover {
+        color: #ffffff;
+    }
+
+    .portfolio-container section {
+        background-color: var(--bg-card);
+        background-image: radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 0);
+        background-size: 20px 20px;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+        scroll-margin-top: 84px;
+    }
+
+    .portfolio-container h2 {
+        color: #ffffff;
+        border-bottom: 2px solid var(--soft-red);
+        padding-bottom: 10px;
+        margin-top: 0;
+        text-transform: uppercase;
+        font-size: 1.38rem;
+        letter-spacing: 1px;
+    }
+
+    .portfolio-container h3 {
+        color: var(--primary-red);
+        margin-top: 22px;
+        margin-bottom: 5px;
+        font-size: 1.22rem;
+    }
+
+    .role-block {
+        padding-bottom: 16px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid rgba(192, 192, 192, 0.12);
+    }
+
+    .role-block:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .portfolio-container .meta {
+        font-style: italic;
+        color: var(--text-muted);
+        margin-bottom: 10px;
+        font-size: 0.94rem;
+    }
+
+    .portfolio-container ul {
+        padding-left: 20px;
+        margin-bottom: 12px;
+    }
+
+    .portfolio-container li {
+        margin-bottom: 7px;
+    }
+
+    .portfolio-container .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .portfolio-container .skills-category {
+        background-color: var(--bg-elevated);
+        padding: 16px;
+        border-radius: 6px;
+        border: 1px solid var(--border-color);
+        border-left: 3px solid var(--soft-red);
+    }
+
+    .portfolio-container .skills-category h4 {
+        margin: 0 0 8px 0;
+        color: #ffffff;
+        font-size: 0.98rem;
+        text-transform: uppercase;
+    }
+
+    .portfolio-container .skills-category p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--text-muted);
+    }
+
+    .portfolio-container .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+    }
+
+    .portfolio-container .project-block {
+        background-color: var(--bg-elevated);
+        padding: 20px;
+        border-radius: 6px;
+        margin-bottom: 18px;
+        border: 1px solid var(--border-color);
+    }
+
+    .portfolio-container .project-skills {
+        font-size: 0.85rem;
+        color: var(--primary-red);
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    /* Platform Links Styling */
     .link-card-layout {
-      grid-template-columns: 1fr;
-      flex-direction: column;
-      text-align: center;
+        display: flex;
+        gap: 24px;
+        background-color: var(--bg-elevated);
+        padding: 20px;
+        border-radius: 6px;
+        border: 1px solid var(--border-color);
+        align-items: center;
     }
 
     .link-card-img {
-      margin: 0 auto;
+        width: 160px;
+        height: auto;
+        border-radius: 4px;
+        border: 1px solid var(--border-color);
+        flex-shrink: 0;
     }
 
-    .achievements-grid,
-    .proposals-grid {
-      grid-template-columns: 1fr;
+    .link-card-btn {
+        display: inline-block;
+        background-color: var(--primary-red);
+        color: #ffffff !important;
+        text-decoration: none !important;
+        padding: 10px 20px;
+        border-radius: 4px;
+        font-weight: bold;
+        margin-top: 12px;
+        transition: background-color 0.25s ease;
+    }
+
+    .link-card-btn:hover {
+        background-color: var(--soft-red);
+    }
+
+    /* Social Layout */
+    .social-media-container {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-top: 18px;
     }
 
     .social-icon-row {
-      flex-direction: column;
-      text-align: center;
+        display: flex;
+        align-items: center;
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-color);
+        padding: 16px 22px;
+        border-radius: 6px;
+        gap: 22px;
     }
-  }
+
+    .social-icon-row div {
+        flex-grow: 1;
+        min-width: 0;
+    }
+
+    .social-icon-row h3 {
+        margin: 0 0 5px 0 !important;
+    }
+
+    /* High-Fidelity Pure CSS Custom Droplet Graphics */
+    .droplet-wrapper {
+        width: 64px;
+        height: 64px;
+        flex-shrink: 0;
+        border-radius: 0 50% 50% 50%;
+        border: 2px solid var(--soft-red);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .linkedin-droplet {
+        background: linear-gradient(135deg, #0077b5, #004471);
+        box-shadow: inset -2px -2px 6px rgba(0,0,0,0.4), inset 2px 2px 6px rgba(255,255,255,0.2);
+    }
+
+    .linkedin-droplet::before {
+        content: "in";
+        color: #ffffff;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 26px;
+        position: relative;
+        top: -1px;
+        text-shadow: 1px 2px 3px rgba(0,0,0,0.3);
+    }
+
+    .youtube-droplet {
+        background: linear-gradient(135deg, #ff0000, #b30000);
+    }
+
+    .youtube-play-shape {
+        width: 0;
+        height: 0;
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+        border-left: 18px solid #ffffff;
+        margin-left: 4px;
+    }
+
+    .instagram-droplet {
+        background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    }
+
+    .instagram-camera-shape {
+        width: 22px;
+        height: 22px;
+        border: 2.5px solid #ffffff;
+        border-radius: 6px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .instagram-camera-shape::after {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border: 2.5px solid #ffffff;
+        border-radius: 50%;
+    }
+
+    .instagram-camera-shape::before {
+        content: "";
+        position: absolute;
+        top: 2px;
+        right: 2px;
+        width: 2.5px;
+        height: 2.5px;
+        background-color: #ffffff;
+        border-radius: 50%;
+    }
+
+    /* Achievements Grid Styling */
+    .achievements-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 20px;
+        margin-top: 18px;
+    }
+
+    .achievement-card {
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .achievement-img-wrapper {
+        width: 100%;
+        height: 230px;
+        overflow: hidden;
+        background-color: #09090b;
+        border-bottom: 1px solid var(--border-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .achievement-img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .achievement-card:hover .achievement-img-wrapper img {
+        transform: scale(1.03);
+    }
+
+    .achievement-content {
+        padding: 15px;
+        flex-grow: 1;
+    }
+
+    /* Proposal Block Layout */
+    .proposal-sub-block {
+        margin-top: 15px;
+        padding: 20px;
+        background-color: var(--bg-elevated);
+        border-radius: 6px;
+        border: 1px solid var(--border-color);
+    }
+
+    @media (max-width: 820px) {
+        .portfolio-container header {
+            flex-direction: column-reverse;
+            text-align: center;
+            padding: 26px 20px;
+        }
+
+        .hero-photo-frame {
+            width: 150px;
+            height: 185px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .nav-container {
+            justify-content: flex-start;
+            overflow-x: auto;
+            flex-wrap: nowrap;
+            padding: 8px 12px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .nav-container a {
+            font-size: 0.75rem;
+            padding: 6px 10px;
+        }
+
+        .portfolio-container {
+            padding: 20px 14px 48px;
+        }
+
+        .portfolio-container section {
+            padding: 20px 16px;
+        }
+
+        .portfolio-container .grid-2,
+        .link-card-layout {
+            grid-template-columns: 1fr;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .link-card-img {
+            margin: 0 auto;
+        }
+
+        .achievements-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .portfolio-container h1 {
+            font-size: 2.15rem;
+        }
+
+        .social-icon-row {
+            flex-direction: column;
+            text-align: center;
+            padding: 18px;
+        }
+    }
 </style>
 </head>
 <body>
 
-<nav class="custom-top-nav">
-  <div class="nav-container">
-    <a href="#about">About</a>
-    <a href="#socials">Socials</a>
-    <a href="#fundraiser">GoFundMe</a>
-    <a href="#book">Books</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#side-hustles">Part-Time</a>
-    <a href="#projects">Projects</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#education">Education</a>
-    <a href="#future-plans">PhD Proposals</a>
-  </div>
+<nav class="custom-top-nav" aria-label="Primary Navigation">
+    <div class="nav-container">
+        <a href="#about">About</a>
+        <a href="#socials">Social Channels</a>
+        <a href="#fundraiser">GoFundMe</a>
+        <a href="#book">Books</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#side-hustles">Side-Hustles</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education &amp; Certs</a>
+        <a href="#future-plans">Future Plans</a>
+    </div>
 </nav>
 
 <div class="portfolio-container">
-
-  <!-- HERO HEADER WITH DEDICATED PHOTO FRAME -->
-  <header id="about">
-    <div class="hero-text">
-      <h1>Miss. Sky Knight</h1>
-      <div class="subtitle">Senior QA Engineer | Software &amp; Game Testing Specialist</div>
-      <div class="hero-location">Essex, United Kingdom</div>
-    </div>
-    <div class="hero-photo-frame">
-      <img src="https://placehold.co/380x460/141414/c0c0c0?text=Add+Your+Photo" alt="Miss. Sky Knight Portrait">
-    </div>
-  </header>
-
-  <section id="socials">
-    <h2>Social Channels &amp; Professional Media</h2>
-    <div class="social-media-container">
-      <div class="social-icon-row">
-        <div class="droplet-wrapper linkedin-droplet"></div>
-        <div>
-          <h3>LinkedIn Professional Profile</h3>
-          <p>Connect with me for engineering inquiries, technical collaboration, manual testing consulting, or enterprise QA automation architecture reviews.</p>
-          <p><a href="https://www.linkedin.com/in/komal-k-09520a5b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank">View Professional Network on LinkedIn</a></p>
+    <header id="about">
+        <div class="hero-text">
+            <h1>Miss. Sky Knight</h1>
+            <div class="subtitle">Senior QA Engineer | Software &amp; Game Testing Specialist</div>
+            <p>Essex, United Kingdom</p>
         </div>
-      </div>
-
-      <div class="social-icon-row">
-        <div class="droplet-wrapper youtube-droplet">
-          <div class="youtube-play-shape"></div>
+        <div class="hero-photo-frame">
+            <img src="https://placehold.co/360x430/121215/c0c0c0?text=Add+Your+Photo" alt="Miss. Sky Knight Portrait">
         </div>
-        <div>
-          <h3>YouTube Stream Portfolio</h3>
-          <p>Subscribe to my official creative log channel <strong>@missknight66</strong> highlighting media work, community milestones, and digital development insights.</p>
-          <p><a href="https://youtube.com/@missknight6?si=4nkWmQpeyduajzNn" target="_blank">Visit YouTube Channel</a></p>
+    </header>
+
+    <section id="socials">
+        <h2>Social Channels &amp; Professional Media</h2>
+        <div class="social-media-container">
+            <div class="social-icon-row">
+                <div class="droplet-wrapper linkedin-droplet" aria-hidden="true"></div>
+                <div>
+                    <h3>LinkedIn Professional Profile</h3>
+                    <p>Connect with me for engineering inquiries, technical collaboration, manual testing consulting, or enterprise QA automation architecture reviews.</p>
+                    <p><a href="https://www.linkedin.com/in/komal-k-09520a5b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">View Professional Network on LinkedIn</a></p>
+                </div>
+            </div>
+
+            <div class="social-icon-row">
+                <div class="droplet-wrapper youtube-droplet" aria-hidden="true">
+                    <div class="youtube-play-shape"></div>
+                </div>
+                <div>
+                    <h3>YouTube Stream Portfolio</h3>
+                    <p>Subscribe to my official creative log channel <strong>@missknight66</strong> highlighting media work, community milestones, and digital development insights.</p>
+                    <p><a href="https://youtube.com/@missknight6?si=4nkWmQpeyduajzNn" target="_blank" rel="noopener noreferrer">Visit YouTube Channel</a></p>
+                </div>
+            </div>
+
+            <div class="social-icon-row">
+                <div class="droplet-wrapper instagram-droplet" aria-hidden="true">
+                    <div class="instagram-camera-shape"></div>
+                </div>
+                <div>
+                    <h3>Instagram Creative Blog</h3>
+                    <p>Follow my personal daily updates, lifestyle highlights, creative fashion production logs, and casual updates via <strong>@missknight66</strong>.</p>
+                    <p><a href="https://www.instagram.com/missknight66?igsh=MTYxbmhyMDAwZ3RtZQ==" target="_blank" rel="noopener noreferrer">Follow on Instagram</a></p>
+                </div>
+            </div>
         </div>
-      </div>
-
-      <div class="social-icon-row">
-        <div class="droplet-wrapper instagram-droplet">
-          <div class="instagram-camera-shape"></div>
-        </div>
-        <div>
-          <h3>Instagram Creative Blog</h3>
-          <p>Follow my personal daily updates, lifestyle highlights, creative fashion production logs, and casual updates via <strong>@missknight66</strong>.</p>
-          <p><a href="https://www.instagram.com/missknight66?igsh=MTYxbmhyMDAwZ3RtZQ==" target="_blank">Follow on Instagram</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="fundraiser">
-    <h2>GoFundMe Campaign</h2>
-    <div class="link-card-layout">
-      <img src="https://placehold.co/300x400/1a1a1a/c0c0c0?text=Skins+%26+Souls" alt="Education Fundraiser - Skins & Souls" class="link-card-img">
-      <div>
-        <h3>Education Fundraiser: Skins&amp;Souls</h3>
-        <p>Support my academic and professional upskilling roadmap. This active campaign helps fund ongoing specialized education modules and infrastructure expansions for software/game testing frameworks.</p>
-        <a href="https://gofund.me/a8b1d0b9c" target="_blank" class="link-card-btn">Support Campaign on GoFundMe</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="book">
-    <h2>Publications &amp; Books</h2>
-    <div class="link-card-layout">
-      <img src="https://placehold.co/300x400/1a1a1a/c0c0c0?text=Okudu+AI" alt="Okudu AI Book Cover" class="link-card-img">
-      <div>
-        <h3>Interactive Literature on Okudu AI</h3>
-        <p>Explore creative concepts and tech-driven content streams published under the alias <strong>@MissKnight</strong> via the Okudu ecosystem.</p>
-        <a href="https://okudu.ai/s/LL4xaEswaMXAjf5dB5LE?r=%40MissKnight" target="_blank" class="link-card-btn">Read on Okudu AI</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="profile">
-    <h2>Professional Profile</h2>
-    <p>Highly accomplished Senior QA Engineer with 9+ years of experience delivering high-quality software and gaming products across mobile, PC, console, and web platforms. Proven ability to drive quality at scale, lead QA teams, and implement robust manual and automated testing strategies in Agile environments.</p>
-    <p>A tech-driven problem solver with strong people skills, recognised for mentoring teams, improving testing processes, and collaborating effectively with developers, designers, and stakeholders. Passionate about continuous improvement, product excellence, and delivering outstanding user experiences.</p>
-    <div class="proposal-sub-block">
-      <h4 style="color: #ffffff; margin: 0 0 10px 0; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px;">Personal Attributes &amp; Matrix</h4>
-      <p><strong style="color: var(--primary-red);">Personality Type:</strong> ENTP — Driven by deep creativity, continuous intellectual curiosity, and functional independence; thrives in innovative problem-solving fields.</p>
-      <p><strong style="color: var(--primary-red);">Languages Known:</strong> English | Hindi | Marathi</p>
-      <p><strong style="color: var(--primary-red);">Hobbies &amp; Interests:</strong> Fitness &amp; wellbeing | Movies &amp; entertainment | Meeting new people &amp; professional networking | Exploring new emerging technology trends and video games</p>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Core Skills &amp; Expertise</h2>
-    <div class="skills-grid">
-      <div class="skills-category">
-        <h4>Software &amp; Game Testing</h4>
-        <p>Manual, Functional, UAT, Regression, Integration, System &amp; Compliance Testing</p>
-      </div>
-      <div class="skills-category">
-        <h4>Automation Frameworks</h4>
-        <p>Selenium (Java), Selenium Grid, REST API Automation</p>
-      </div>
-      <div class="skills-category">
-        <h4>Non-Functional Testing</h4>
-        <p>Performance (JMeter), Load &amp; Stress Testing, Security Testing (Burp, ZAP)</p>
-      </div>
-      <div class="skills-category">
-        <h4>Platforms &amp; Environments</h4>
-        <p>iOS, Android, PC, PlayStation, Xbox, Web Applications</p>
-      </div>
-      <div class="skills-category">
-        <h4>Tools &amp; Infrastructure</h4>
-        <p>Firebase, Crashlytics, AppsFlyer, Metabase, Postman, Jira, Jenkins, Azure, AWS</p>
-      </div>
-      <div class="skills-category">
-        <h4>Leadership &amp; Strategy</h4>
-        <p>Team Management, Mentoring, Agile/Scrum, Stakeholder Communication, Test Planning</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Professional Experience</h2>
-
-    <!-- Implicit Conversions -->
-    <div class="role-block">
-      <h3>Senior Quality Assurance (Contract - Remote)</h3>
-      <div class="meta">Implicit Conversions&trade; (United States) | Feb 2025 – Apr 2025 · 3 mos</div>
-      <ul>
-        <li>Testing the games getting ported from PSP, PS1, Nintendo Switch to latest consoles using in-house emulator engines along with market ready emulators.</li>
-      </ul>
-    </div>
-
-    <!-- Career Break / MSc -->
-    <div class="role-block">
-      <h3>Career transition</h3>
-      <div class="meta">Career break | Jan 2024 – Jan 2025 · 1 yr 1 mo | Birmingham, England, United Kingdom</div>
-      <p><strong>Master of Science (MSc.) – Computer Science | Birmingham City University | Jan 2024 – Jan 2025 | UK</strong></p>
-      <p style="color: var(--silver-bright); font-weight: 600; margin-top: 8px;">Course Work:</p>
-      <ul>
-        <li>AI Fundamentals: Supervised, Unsupervised and Reinforcement Learning using Python in Google Colab</li>
-        <li>S/W Development: Python, Web development: JavaScript</li>
-        <li>S/W Analysis and design: SDLC, STLC, S/W Domains, Database development and design: RDBMS</li>
-        <li>Research and Project Management: Project management approaches like Agile, Research Techniques</li>
-        <li>Dissertation: Exploring Machine Learning approaches in Supervised Learning to solve Classification problems</li>
-      </ul>
-    </div>
-
-    <!-- Kwalee Senior -->
-    <div class="role-block">
-      <h3>Senior QA Technician</h3>
-      <div class="meta">Kwalee · Full-time (2 yrs 1 mo total) · On-site | Jan 2023 – Nov 2023 · 11 mos | Bengaluru, Karnataka, India</div>
-      <ul>
-        <li>Making sure successful projects are launched within the stipulated deadlines</li>
-        <li>Work on Agile project release models and plan QA test strategies based on ever-changing requirements</li>
-        <li>Evolve testing methods to ensure full coverage</li>
-        <li>Working on multiple projects simultaneously</li>
-        <li>Test plan creation and execution, Task allocation, Planning day to day test activities</li>
-        <li>Teaching testing processes to fellow team mates and encourage them to follow ethically correct practices.</li>
-      </ul>
-    </div>
-
-    <!-- Kwalee Junior -->
-    <div class="role-block">
-      <h3>QA Technician</h3>
-      <div class="meta">Kwalee · Full-time · On-site | Nov 2021 – Jan 2023 · 1 yr 3 mos | Bangalore</div>
-      <ul>
-        <li>Mobile Game testing : iOS and Android devices (phones and tablets)</li>
-        <li>Ad checks: Testing ads on various ad mediators n ad providers</li>
-        <li>Analytics (generating and reading) : Installs, crashes, revenue</li>
-        <li>Test case and Test Plan Execution</li>
-        <li>Exposure to all testing processes from Smoke, System to Regressions.</li>
-      </ul>
-    </div>
-
-    <!-- Elevate K-12 -->
-    <div class="role-block">
-      <h3>Senior Quality Assurance Engineer</h3>
-      <div class="meta">Elevate K-12 · Full-time · Hybrid | Jan 2020 – Oct 2020 · 10 mos | Mumbai Metropolitan Region</div>
-      <ul>
-        <li>Setup Selenium Grid Automation for Load Testing Online Sessions</li>
-        <li>Exposure to Automation of Angular Application (Protractor)</li>
-        <li>Improve QA Team productivity by optimising various QA processes</li>
-        <li>Working on Infrastructure testing (Performance, Automation)</li>
-        <li>RnD and implementation of Video conferencing tools (TestRTC)</li>
-      </ul>
-    </div>
-
-    <!-- Webonise -->
-    <div class="role-block">
-      <h3>Senior Executive Quality Assurance</h3>
-      <div class="meta">Webonise · Full-time · Hybrid | Jan 2017 – Nov 2019 · 2 yrs 11 mos | Pune District, Maharashtra, India</div>
-      <ul>
-        <li>Specializing in Manual testing which includes Regression and retest, Functionality, UAT, UI, System and Integration Testing, Smoke as well as Sanity testing</li>
-        <li>Hands on experience in SDLC and STLC in Agile Environment</li>
-        <li>Exposure to Automation (Selenium with Java, TestNG and Jenkins)</li>
-        <li>Performance testing (Jmeter, Blazemeter and Jenkins)</li>
-        <li>Database Testing (Creating Data sets, using concepts of class partitioning)</li>
-        <li>Frequently performed cross browser, responsive and client side performance testing.</li>
-      </ul>
-    </div>
-
-    <!-- Ubisoft -->
-    <div class="role-block">
-      <h3>Junior Game Tester</h3>
-      <div class="meta">Ubisoft · Full-time · On-site | Mar 2014 – Jan 2017 · 2 yrs 11 mos | Pune/Pimpri-Chinchwad Area</div>
-      <ul>
-        <li>Study game design documents and prepare presentations</li>
-        <li>Conduct sessions to explain them to team members.</li>
-        <li>Creating and executing test plans and test cases.</li>
-        <li>Task distribution and handling with reports creation</li>
-        <li>Multitasking on projects and test processes</li>
-        <li>Training and mentoring new Joiners</li>
-      </ul>
-    </div>
-
-    <!-- Convergys -->
-    <div class="role-block">
-      <h3>Technical Support Engineer</h3>
-      <div class="meta">Convergys India Services Private Limited, Pune · Full-time · On-site | Apr 2013 – Nov 2013 · 8 mos | Pune Division, Maharashtra, India</div>
-      <ul>
-        <li>Process: Microsoft Office 365 Inbound Calling to resolve issues related to Outlook and Office 365.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="side-hustles">
-    <h2>Part-Time Work &amp; Side-Hustles</h2>
-
-    <div class="role-block">
-      <h3>Housekeeper</h3>
-      <div class="meta">Park Holidays UK · Contract | Jul 2026 – Sep 2026 · 3 mos | United Kingdom · On-site</div>
-      <ul>
-        <li>Hoover, dusting, mopping, dishes, laundry, ironing, spiderwebs, deep clean, and commercial space and equipment cleaning.</li>
-      </ul>
-    </div>
-
-    <div class="role-block">
-      <h3>Cleaner</h3>
-      <div class="meta">Jenzo Cleaning Services · Part-time | Jun 2026 – Jul 2026 · 2 mos | Essex, England, United Kingdom · On-site</div>
-      <p><strong>Home Cleaning Services</strong></p>
-      <ul>
-        <li>Builders clean, residential and commercial space cleaning, hotels and motels, hoovering, mopping, dusting, dishes, and closets.</li>
-      </ul>
-    </div>
-
-    <div class="role-block">
-      <h3>Fashion Model</h3>
-      <div class="meta">Freelance | May 2024 – Present | Essex, England</div>
-      <ul>
-        <li>Participated in dynamic runway projects, live studio sessions, and commercial brand exhibitions.</li>
-        <li>Modeled diverse style segments including high-fashion apparel, modern collections, and specialized garments (e.g., silk and chiffon fashion workshops).</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Detailed Projects Summary</h2>
-
-    <div class="project-block">
-      <h3>Selenium Automation Setup for Functionality</h3>
-      <div class="meta">Associated with Elevate K-12 | Mar 2020 – Sep 2020</div>
-      <ul>
-        <li>Created a structured framework for functionality-based automation test cases.</li>
-        <li>Worked directly on the recovery and maintenance of existing automation scripts.</li>
-        <li>Set up a comprehensive, end-to-end automation process designed to be utilized efficiently by the entire QA team.</li>
-        <li>Led training and mentoring activities for team members regarding functional web automation using Selenium with Java.</li>
-      </ul>
-      <div class="project-skills">Skills: Test Cases, Automation Testing, Selenium, Java, Mentoring</div>
-    </div>
-
-    <div class="project-block">
-      <h3>Selenium Grid Project Setup for Load Testing</h3>
-      <div class="meta">Associated with Elevate K-12 | Jan 2020 – Mar 2020</div>
-      <ul>
-        <li>Worked on setting up complex load testing automation designed to handle and host multiple concurrent conferences at once.</li>
-        <li>Deeply involved in initial project framework design, coding, script recovery, and final suite execution.</li>
-        <li>Updated core code blocks to ensure seamless Selenium grid integration with Azure Virtual Machines.</li>
-        <li>Explored and validated aspects of grid setups to reliably run simulated live conferences continuously for 1 hour.</li>
-      </ul>
-      <div class="project-skills">Skills: Load Testing, Selenium Grid, Azure VMs, Framework Design, Coding</div>
-    </div>
-
-    <div class="project-block">
-      <h3>Process Management</h3>
-      <div class="meta">Associated with Webonise | Jan 2017 – Oct 2019</div>
-      <ul>
-        <li>Managed end-to-end testing and complex production deployments as the sole QA engineer on a core LMS Web Application.</li>
-        <li>Organized critical non-functional testing cycles (Performance and Security tests) whenever required, coordinating seamlessly with dev-ops and engineering teams.</li>
-        <li>Initiated and established various structural processes in documentation, creating updated bug writing standards, detailed test plans, and clear report templates for other QA members to refer to.</li>
-      </ul>
-      <div class="project-skills">Skills: Process Optimization, Agile Methodologies, Non-Functional Testing, Teamwork</div>
-    </div>
-
-    <div class="project-block">
-      <h3>Infrastructure Migration</h3>
-      <div class="meta">Associated with Webonise | Jan 2018 – Jan 2018</div>
-      <ul>
-        <li>Researched and validated various AWS cloud services and cloud load balancers specifically for target testing purposes.</li>
-        <li>Performed deep Load and Stress tests utilizing JMeter integrated with Jenkins as the automated job scheduler.</li>
-        <li>Worked with advanced security testing tools like Burp Suite and OWASP Zap for basic traffic monitoring and network port scans.</li>
-        <li>Multitasked efficiently between functional validation and non-functional testing areas within stipulated tight timeframes, successfully delivering the new infrastructure migration layout.</li>
-      </ul>
-      <div class="project-skills">Skills: AWS, JMeter, Jenkins, Burp Suite, OWASP Zap, Security Testing, Stress Testing</div>
-    </div>
-
-    <div class="project-block">
-      <h3>Team Management</h3>
-      <div class="meta">Associated with Ubisoft | Dec 2014 – Jan 2017</div>
-      <ul>
-        <li>Managed daily task distribution and cross-functional resource management throughout the full development lifecycle of various AAA projects.</li>
-        <li>Led creation and execution workflows for master Test Plans, deep Test Cases, and sweeping Regression sweeps.</li>
-        <li>Collaborated directly on complex multiplayer tests and drove other team bonding activities, which included building presentations to explain design documents to team members.</li>
-        <li>Communicated fluidly with core developers and designers via video/conference calls, emails, and internal chats regarding project requirements.</li>
-      </ul>
-      <div class="project-skills">Skills: Teamwork, Team Leadership, Task Allocation, Resource Management, Test Planning</div>
-    </div>
-
-    <div class="project-block">
-      <h3>Training and Mentoring Activities</h3>
-      <div class="meta">Associated with Ubisoft | Aug 2015 – Jan 2017</div>
-      <ul>
-        <li>Conducted regular, structured training batches for onboarding new internal QA joiners.</li>
-        <li>Provided deep-dive training for basic game dynamics, engine behaviors, and explicit types of testing methodologies used.</li>
-        <li>Taught trainees the advanced use of Jira bug-bases, including tracking, creating, isolating issues, managing bug lifecycles, and parsing critical testing terminologies (Severity, Probability, Priorities, etc.).</li>
-      </ul>
-      <div class="project-skills">Skills: Mentoring, Technical Training, Jira, Defect Lifecycle, Game Dynamics</div>
-    </div>
-  </section>
-
-  <section id="achievements">
-    <h2>Achievements, Publications &amp; Photo Gallery</h2>
-    <div class="achievements-grid">
-      <div class="achievement-card">
-        <div class="achievement-img-wrapper">
-          <img src="https://placehold.co/600x400/141414/c0c0c0?text=MobyGames+Photo" alt="MobyGames Profile - Komal Khandetod">
-        </div>
-        <div class="achievement-content">
-          <p><strong>Industry Profile Feature:</strong> Officially credited professional on <strong>MobyGames</strong>, validating hands-on engineering contributions to several major commercial PC and Console releases.</p>
-        </div>
-      </div>
-
-      <div class="achievement-card">
-        <div class="achievement-img-wrapper">
-          <img src="https://placehold.co/600x400/141414/c0c0c0?text=Kwalee+QA+Photo" alt="The Kwalee Blog - Celebrating QA">
-        </div>
-        <div class="achievement-content">
-          <p><strong>Corporate Blog Highlight:</strong> Featured in <em>The Kwalee Blog ("Celebrating QA: The Heroes in the Shadows")</em>, detailing the technical day-to-day role and contribution toward chart-topping mobile and cross-platform games.</p>
-        </div>
-      </div>
-
-      <div class="achievement-card">
-        <div class="achievement-img-wrapper">
-          <img src="https://placehold.co/600x400/141414/c0c0c0?text=TOEFL+Photo" alt="TOEFL Score Report">
-        </div>
-        <div class="achievement-content">
-          <p><strong>Language Proficiency Certification:</strong> Obtained a verified <strong>TOEFL iBT Score of 86/120</strong> (Reading: 19, Listening: 24, Speaking: 23, Writing: 20) confirming excellent professional English communication.</p>
-        </div>
-      </div>
-
-      <div class="achievement-card">
-        <div class="achievement-img-wrapper">
-          <img src="https://placehold.co/600x400/141414/c0c0c0?text=Runway+Model+Photo" alt="Fashion Model Runway Exhibit">
-        </div>
-        <div class="achievement-content">
-          <p><strong>Creative Milestones:</strong> Acted as a live runway fashion model presenting custom pieces for designers at the <em>Colchester Arts Centre</em> exhibition event.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="grid-2" id="education">
-    <section>
-      <h2>Education</h2>
-      <h3>Master of Computer Science</h3>
-      <div class="meta">Birmingham City University | Jan 2024 – Jan 2025</div>
-      <p style="color: var(--silver-bright);">Grade: Pass [2:2]</p>
-
-      <h3>Bachelor of Engineering - Information Technology</h3>
-      <div class="meta">Imperial College of Engineering &amp; Research | Pune University | 2008 – 2012</div>
-      <p style="color: var(--silver-bright);">Grade: 58.83%</p>
-
-      <h3>Higher Secondary Certificate (HSC)</h3>
-      <div class="meta">Maharashtra State Board (MSBSHSE) | Science | 2006 – 2008</div>
-      <p style="color: var(--silver-bright);">Grade: Pass</p>
     </section>
 
-    <section id="certifications">
-      <h2>Licenses &amp; Certifications</h2>
-      <h3>Diploma in Computer Software</h3>
-      <div class="meta">APTECH Computer Education</div>
-      <p>Issued Jul 2007</p>
-
-      <h3>Diploma in Software Testing</h3>
-      <div class="meta">SEED Infotech Ltd</div>
-      <p>Issued Feb 2014</p>
+    <section id="fundraiser">
+        <h2>GoFundMe Campaign</h2>
+        <div class="link-card-layout">
+            <img src="https://placehold.co/300x400/17171b/fff?text=Skins+%26+Souls" alt="Education Fundraiser - Skins & Souls" class="link-card-img">
+            <div>
+                <h3>Education Fundraiser: Skins&amp;Souls</h3>
+                <p>Support my academic and professional upskilling roadmap. This active campaign helps fund ongoing specialized education modules and infrastructure expansions for software/game testing frameworks.</p>
+                <a href="https://gofund.me/a8b1d0b9c" target="_blank" rel="noopener noreferrer" class="link-card-btn">Support Campaign on GoFundMe</a>
+            </div>
+        </div>
     </section>
-  </div>
 
-  <section id="future-plans">
-    <h2>Future Plans &amp; PhD Research Proposals</h2>
-    <p style="margin-bottom: 10px; color: var(--silver-accent);">Target Roadmap Matrix &amp; Academic Framework Focus</p>
+    <section id="book">
+        <h2>Publications &amp; Books</h2>
+        <div class="link-card-layout">
+            <img src="https://placehold.co/300x400/17171b/fff?text=Okudu+AI" alt="Okudu AI Book Cover" class="link-card-img">
+            <div>
+                <h3>Interactive Literature on Okudu AI</h3>
+                <p>Explore creative concepts and tech-driven content streams published under the alias <strong>@MissKnight</strong> via the Okudu ecosystem.</p>
+                <a href="https://okudu.ai/s/LL4xaEswaMXAjf5dB5LE?r=%40MissKnight" target="_blank" rel="noopener noreferrer" class="link-card-btn">Read on Okudu AI</a>
+            </div>
+        </div>
+    </section>
 
-    <div class="proposals-grid">
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 01</span>
-        <h4>Survival Instincts for all the Little Ones!!</h4>
-        <p>Core research topic placeholder — add abstract or framework notes here.</p>
-      </div>
+    <section id="profile">
+        <h2>Professional Profile</h2>
+        <p>Highly accomplished Senior QA Engineer with 9+ years of experience delivering high-quality software and gaming products across mobile, PC, console, and web platforms. Proven ability to drive quality at scale, lead QA teams, and implement robust manual and automated testing strategies in Agile environments.</p>
+        <p>A tech-driven problem solver with strong people skills, recognised for mentoring teams, improving testing processes, and collaborating effectively with developers, designers, and stakeholders. Passionate about continuous improvement, product excellence, and delivering outstanding user experiences.</p>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 02</span>
-        <h4>Digital Collective Consciousness</h4>
-        <p>Exploration of foundational system architectures and cheat codes.</p>
-      </div>
+        <div class="proposal-sub-block" style="margin-top: 20px;">
+            <h4 style="color: #ffffff; margin: 0 0 10px 0; font-size: 1.1rem;">Personal Attributes &amp; Matrix</h4>
+            <p style="margin: 5px 0;"><strong style="color: var(--primary-red);">Personality Type:</strong> ENTP — Driven by deep creativity, continuous intellectual curiosity, and functional independence; thrives in innovative problem-solving fields.</p>
+            <p style="margin: 5px 0;"><strong style="color: var(--primary-red);">Languages Known:</strong> English | Hindi | Marathi</p>
+            <p style="margin: 5px 0;"><strong style="color: var(--primary-red);">Hobbies &amp; Interests:</strong> Fitness &amp; wellbeing | Movies &amp; entertainment | Meeting new people &amp; professional networking | Exploring new emerging technology trends and video games</p>
+        </div>
+    </section>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 03</span>
-        <h4>Shape of Multiverse</h4>
-        <p>Bridging computational lines between quantum mechanics and general energy formulas (E = mc<sup>2</sup>).</p>
-      </div>
+    <section id="skills">
+        <h2>Core Skills &amp; Expertise</h2>
+        <div class="skills-grid">
+            <div class="skills-category">
+                <h4>Software &amp; Game Testing</h4>
+                <p>Manual, Functional, UAT, Regression, Integration, System &amp; Compliance Testing</p>
+            </div>
+            <div class="skills-category">
+                <h4>Automation Frameworks</h4>
+                <p>Selenium (Java), Selenium Grid, REST API Automation</p>
+            </div>
+            <div class="skills-category">
+                <h4>Non-Functional Testing</h4>
+                <p>Performance (JMeter), Load &amp; Stress Testing, Security Testing (Burp, ZAP)</p>
+            </div>
+            <div class="skills-category">
+                <h4>Platforms &amp; Environments</h4>
+                <p>iOS, Android, PC, PlayStation, Xbox, Web Applications</p>
+            </div>
+            <div class="skills-category">
+                <h4>Tools &amp; Infrastructure</h4>
+                <p>Firebase, Crashlytics, AppsFlyer, Metabase, Postman, Jira, Jenkins, Azure, AWS</p>
+            </div>
+            <div class="skills-category">
+                <h4>Leadership &amp; Strategy</h4>
+                <p>Team Management, Mentoring, Agile/Scrum, Stakeholder Communication, Test Planning</p>
+            </div>
+        </div>
+    </section>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 04</span>
-        <h4>&#928; PeaceBlanket Hypothesis</h4>
-        <p>Interactive implementation utilizing YouTube as a core platform project medium.</p>
-      </div>
+    <section id="experience">
+        <h2>Professional Experience</h2>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 05</span>
-        <h4>Collective Consciousness</h4>
-        <p>Analysis of dark-side representations normalized within structural frameworks (Jungian Philosophy).</p>
-      </div>
+        <div class="role-block">
+            <h3>Senior Quality Assurance (Contract - Remote)</h3>
+            <div class="meta">Implicit Conversions&trade; (US-Based) | Feb 2025 – Apr 2025 · 3 mos</div>
+            <p><strong>Product:</strong> Game Porting - Legacy Sony titles to new Sony consoles &amp; Nintendo Switch</p>
+            <ul>
+                <li>Testing the games getting ported from PSP, PS1, Nintendo Switch to latest consoles using in-house emulator engines along with market ready emulators.</li>
+                <li>Led end-to-end QA activities, quality, stability, and compliance across next-gen platforms in a remote Agile environment.</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 06</span>
-        <h4>Everything is Connected</h4>
-        <p>Deep structural mapping of Epigenetics, DNA, and Ancient Cultures leading to unified Hive Mind systems.</p>
-      </div>
+        <div class="role-block">
+            <h3>Career transition</h3>
+            <div class="meta">Career break | Jan 2024 – Jan 2025 · 1 yr 1 mo | Birmingham, England, United Kingdom</div>
+            <p><strong>Master of Science (MSc.) – Computer Science | Birmingham City University | Jan 2024 – Jan 2025 | UK</strong></p>
+            <p style="color: var(--text-main); font-weight: 600;">Course Work:</p>
+            <ul>
+                <li>AI Fundamentals: Supervised, Unsupervised and Reinforcement Learning using Python in Google Colab</li>
+                <li>S/W Development: Python, Web development: JavaScript</li>
+                <li>S/W Analysis and design: SDLC, STLC, S/W Domains, Database development and design: RDBMS</li>
+                <li>Research and Project Management: Project management approaches like Agile, Research Techniques</li>
+                <li>Dissertation: Exploring Machine Learning approaches in Supervised Learning to solve Classification problems</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 07</span>
-        <h4>Time Travel Dynamics</h4>
-        <p>Vertical trajectories, creation vectors of artificial wormholes, CPTSD correlations, and black hole behavior.</p>
-      </div>
+        <div class="role-block">
+            <h3>Senior QA Technician</h3>
+            <div class="meta">Kwalee · Full-time (2 yrs 1 mo total) · On-site | Jan 2023 – Nov 2023 · 11 mos | Bengaluru, Karnataka, India</div>
+            <p><strong>Products:</strong> Hyper-Casual, Hybrid-Casual &amp; Casual Mobile Games</p>
+            <ul>
+                <li>Making sure successful projects are launched within the stipulated deadlines.</li>
+                <li>Work on Agile project release models and plan QA test strategies based on ever-changing requirements.</li>
+                <li>Evolve testing methods to ensure full coverage across multiple projects simultaneously.</li>
+                <li>Test plan creation and execution, task allocation, and planning day-to-day test activities.</li>
+                <li>Teaching testing processes to fellow teammates and encouraging ethically correct practices.</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 08</span>
-        <h4>Error Correction Coefficient Matrix</h4>
-        <p>Computing the shortest localized path traveled by light and matter across deep space travel frameworks.</p>
-      </div>
+        <div class="role-block">
+            <h3>QA Technician</h3>
+            <div class="meta">Kwalee · Full-time · On-site | Nov 2021 – Jan 2023 · 1 yr 3 mos | Bangalore</div>
+            <ul>
+                <li>Mobile game testing across iOS and Android devices (phones and tablets).</li>
+                <li>Ad checks: testing ads on various ad mediators and ad providers.</li>
+                <li>Analytics (generating and reading): installs, crashes, and revenue.</li>
+                <li>Test case and test plan execution with exposure to testing processes from Smoke and System to Regression.</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 09</span>
-        <h4>Eutopia Architecture</h4>
-        <p>Futuristic human civilization scaling metrics tracking developmental migrations from Type 0 to Type 1 civilizations.</p>
-      </div>
+        <div class="role-block">
+            <h3>Senior Quality Assurance Engineer</h3>
+            <div class="meta">Elevate K-12 · Full-time · Hybrid | Jan 2020 – Oct 2020 · 10 mos | Mumbai Metropolitan Region</div>
+            <ul>
+                <li>Setup Selenium Grid automation for load testing online sessions.</li>
+                <li>Exposure to automation of Angular applications (Protractor).</li>
+                <li>Improved QA team productivity by optimising various QA processes.</li>
+                <li>Working on infrastructure testing (performance and automation) and R&amp;D/implementation of video conferencing tools (TestRTC).</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 10</span>
-        <h4>Quantum Entanglement &amp; Black Holes</h4>
-        <p>Multi-system tracking mechanics and theoretical interaction modeling.</p>
-      </div>
+        <div class="role-block">
+            <h3>Senior Executive Quality Assurance</h3>
+            <div class="meta">Webonise Lab Pvt. Ltd. · Full-time · Hybrid | Jan 2017 – Nov 2019 · 2 yrs 11 mos | Pune District, Maharashtra, India</div>
+            <p><strong>Product:</strong> Learning Management System (Web Platform)</p>
+            <ul>
+                <li>Specializing in manual testing including Regression and retest, Functionality, UAT, UI, System and Integration Testing, Smoke as well as Sanity testing.</li>
+                <li>Hands-on experience in SDLC and STLC in an Agile environment.</li>
+                <li>Exposure to automation (Selenium with Java, TestNG and Jenkins) and performance testing (JMeter, Blazemeter and Jenkins).</li>
+                <li>Database testing (creating data sets using concepts of class partitioning) and frequent cross-browser, responsive, and client-side performance testing.</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card">
-        <span class="proposal-num">Proposal 11</span>
-        <h4>Universal Cache Memory Hypothesis</h4>
-        <p>Latency computing metrics tracking parameters at 8.20 mins / 500 seconds scales.</p>
-      </div>
+        <div class="role-block">
+            <h3>Junior Game Tester</h3>
+            <div class="meta">Ubisoft Entertainment India Pvt. Ltd. · Full-time · On-site | Mar 2014 – Jan 2017 · 2 yrs 11 mos | Pune/Pimpri-Chinchwad Area</div>
+            <p><strong>Titles:</strong> Valiant Hearts, Just Dance (2015 and 2016), For Honor, Might &amp; Magic Heroes VII</p>
+            <ul>
+                <li>Study game design documents, prepare presentations, and conduct sessions to explain them to team members.</li>
+                <li>Creating and executing test plans and test cases, task distribution, and handling report creation.</li>
+                <li>Multitasking on projects and test processes, plus training and mentoring new joiners.</li>
+            </ul>
+        </div>
 
-      <div class="proposal-card" style="border-style: dashed; border-top-style: solid;">
-        <span class="proposal-num">Proposal 12</span>
-        <h4>Open Slot / Upcoming Proposal</h4>
-        <p>Reserved frame for your 12th PhD research topic or dissertation concept.</p>
-      </div>
+        <div class="role-block">
+            <h3>Technical Support Engineer</h3>
+            <div class="meta">Convergys India Services Private Limited · Full-time · On-site | Apr 2013 – Nov 2013 · 8 mos | Pune Division, Maharashtra, India</div>
+            <ul>
+                <li>Process: Microsoft Office 365 inbound calling to resolve issues related to Outlook and Office 365.</li>
+                <li>Provided Tier-1 and Tier-2 enterprise support while maintaining high CSAT and service quality standards.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="side-hustles">
+        <h2>Side-Hustles</h2>
+
+        <div class="role-block">
+            <h3>Housekeeper</h3>
+            <div class="meta">Park Holidays UK · Contract | Jul 2026 – Sep 2026 · 3 mos | United Kingdom · On-site</div>
+            <ul>
+                <li>Hoover, dusting, mopping, dishes, laundry, ironing, spiderwebs, deep clean, and commercial space and equipment cleaning.</li>
+            </ul>
+        </div>
+
+        <div class="role-block">
+            <h3>Cleaner</h3>
+            <div class="meta">Jenzo Cleaning Services · Part-time | Jun 2026 – Jul 2026 · 2 mos | Essex, England, United Kingdom · On-site</div>
+            <p><strong>Home Cleaning Services</strong></p>
+            <ul>
+                <li>Builders clean, residential and commercial space cleaning, hotels and motels, hoovering, mopping, dusting, dishes, and closets.</li>
+            </ul>
+        </div>
+
+        <div class="role-block">
+            <h3>Fashion Model</h3>
+            <div class="meta">Freelance | May 2024 – Present | Essex, England</div>
+            <ul>
+                <li>Participated in dynamic runway projects, live studio sessions, and commercial brand exhibitions.</li>
+                <li>Modeled diverse style segments including high-fashion apparel, modern collections, and specialized garments (e.g., silk and chiffon fashion workshops).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Detailed Projects Summary</h2>
+
+        <div class="project-block">
+            <h3>Selenium Automation Setup for Functionality</h3>
+            <div class="meta">Associated with Elevate K-12 | Mar 2020 – Sep 2020</div>
+            <ul>
+                <li>Created a structured framework for functionality-based automation test cases.</li>
+                <li>Worked directly on the recovery and maintenance of existing automation scripts.</li>
+                <li>Set up a comprehensive, end-to-end automation process designed to be utilized efficiently by the entire QA team.</li>
+                <li>Led training and mentoring activities for team members regarding functional web automation using Selenium with Java.</li>
+            </ul>
+            <div class="project-skills">Skills: Test Cases, Automation Testing, Selenium, Java, Mentoring</div>
+        </div>
+
+        <div class="project-block">
+            <h3>Selenium Grid Project Setup for Load Testing</h3>
+            <div class="meta">Associated with Elevate K-12 | Jan 2020 – Mar 2020</div>
+            <ul>
+                <li>Worked on setting up complex load testing automation designed to handle and host multiple concurrent conferences at once.</li>
+                <li>Deeply involved in initial project framework design, coding, script recovery, and final suite execution.</li>
+                <li>Updated core code blocks to ensure seamless Selenium grid integration with Azure Virtual Machines.</li>
+                <li>Explored and validated aspects of grid setups to reliably run simulated live conferences continuously for 1 hour.</li>
+            </ul>
+            <div class="project-skills">Skills: Load Testing, Selenium Grid, Azure VMs, Framework Design, Coding</div>
+        </div>
+
+        <div class="project-block">
+            <h3>Process Management</h3>
+            <div class="meta">Associated with Webonise | Jan 2017 – Oct 2019</div>
+            <ul>
+                <li>Managed end-to-end testing and complex production deployments as the sole QA engineer on a core LMS Web Application.</li>
+                <li>Organized critical non-functional testing cycles (Performance and Security tests) whenever required, coordinating seamlessly with dev-ops and engineering teams.</li>
+                <li>Initiated and established various structural processes in documentation, creating updated bug writing standards, detailed test plans, and clear report templates for other QA members to refer to.</li>
+            </ul>
+            <div class="project-skills">Skills: Process Optimization, Agile Methodologies, Non-Functional Testing, Teamwork</div>
+        </div>
+
+        <div class="project-block">
+            <h3>Infrastructure Migration</h3>
+            <div class="meta">Associated with Webonise | Jan 2018 – Jan 2018</div>
+            <ul>
+                <li>Researched and validated various AWS cloud services and cloud load balancers specifically for target testing purposes.</li>
+                <li>Performed deep Load and Stress tests utilizing JMeter integrated with Jenkins as the automated job scheduler.</li>
+                <li>Worked with advanced security testing tools like Burp Suite and OWASP Zap for basic traffic monitoring and network port scans.</li>
+                <li>Multitasked efficiently between functional validation and non-functional testing areas within stipulated tight timeframes, successfully delivering the new infrastructure migration layout.</li>
+            </ul>
+            <div class="project-skills">Skills: AWS, JMeter, Jenkins, Burp Suite, OWASP Zap, Security Testing, Stress Testing</div>
+        </div>
+
+        <div class="project-block">
+            <h3>Team Management</h3>
+            <div class="meta">Associated with Ubisoft | Dec 2014 – Jan 2017</div>
+            <ul>
+                <li>Managed daily task distribution and cross-functional resource management throughout the full development lifecycle of various AAA projects.</li>
+                <li>Led creation and execution workflows for master Test Plans, deep Test Cases, and sweeping Regression sweeps.</li>
+                <li>Collaborated directly on complex multiplayer tests and drove other team bonding activities, which included building presentations to explain design documents to team members.</li>
+                <li>Communicated fluidly with core developers and designers via video/conference calls, emails, and internal chats regarding project requirements.</li>
+            </ul>
+            <div class="project-skills">Skills: Teamwork, Team Leadership, Task Allocation, Resource Management, Test Planning</div>
+        </div>
+
+        <div class="project-block">
+            <h3>Training and Mentoring Activities</h3>
+            <div class="meta">Associated with Ubisoft | Aug 2015 – Jan 2017</div>
+            <ul>
+                <li>Conducted regular, structured training batches for onboarding new internal QA joiners.</li>
+                <li>Provided deep-dive training for basic game dynamics, engine behaviors, and explicit types of testing methodologies used.</li>
+                <li>Taught trainees the advanced use of Jira bug-bases, including tracking, creating, isolating issues, managing bug lifecycles, and parsing critical testing terminologies (Severity, Probability, Priorities, etc.).</li>
+            </ul>
+            <div class="project-skills">Skills: Mentoring, Technical Training, Jira, Defect Lifecycle, Game Dynamics</div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements &amp; Publications</h2>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-img-wrapper">
+                    <img src="https://placehold.co/600x400/121215/fff?text=MobyGames" alt="MobyGames Profile - Komal Khandetod">
+                </div>
+                <div class="achievement-content">
+                    <p><strong>Industry Profile Feature:</strong> Officially credited professional on <strong>MobyGames</strong>, validating hands-on engineering contributions to several major commercial PC and Console releases.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card">
+                <div class="achievement-img-wrapper">
+                    <img src="https://placehold.co/600x400/121215/fff?text=Kwalee+QA" alt="The Kwalee Blog - Celebrating QA">
+                </div>
+                <div class="achievement-content">
+                    <p><strong>Corporate Blog Highlight:</strong> Featured in <em>The Kwalee Blog ("Celebrating QA: The Heroes in the Shadows")</em>, detailing the technical day-to-day role and contribution toward chart-topping mobile and cross-platform games.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card">
+                <div class="achievement-img-wrapper">
+                    <img src="https://placehold.co/600x400/121215/fff?text=TOEFL" alt="TOEFL Score Report">
+                </div>
+                <div class="achievement-content">
+                    <p><strong>Language Proficiency Certification:</strong> Obtained a verified <strong>TOEFL iBT Score of 86/120</strong> (Reading: 19, Listening: 24, Speaking: 23, Writing: 20) confirming excellent professional English communication.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card">
+                <div class="achievement-img-wrapper">
+                    <img src="https://placehold.co/600x400/121215/fff?text=Fashion" alt="Fashion Model Runway Exhibit">
+                </div>
+                <div class="achievement-content">
+                    <p><strong>Creative Milestones:</strong> Acted as a live runway fashion model presenting custom pieces for designers at the <em>Colchester Arts Centre</em> exhibition event.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid-2" id="education">
+        <section>
+            <h2>Education</h2>
+            <h3>Master of Science (MSc.) – Computer Science</h3>
+            <div class="meta">Birmingham City University | Jan 2024 – Jan 2025 | UK</div>
+            <p style="margin: 5px 0 12px 0; font-size: 0.95rem; color: var(--text-main);">Grade: Pass [2:2]</p>
+            <ul>
+                <li><strong>AI Fundamentals:</strong> Supervised, Unsupervised and Reinforcement Learning using Python in Google Colab</li>
+                <li><strong>S/W Development:</strong> Python, Web development: JavaScript</li>
+                <li><strong>S/W Analysis and design:</strong> SDLC, STLC, S/W Domains, Database development and design: RDBMS</li>
+                <li><strong>Research and Project Management:</strong> Project management approaches like Agile, Research Techniques</li>
+                <li><strong>Dissertation:</strong> Exploring Machine Learning approaches in Supervised Learning to solve Classification problems</li>
+            </ul>
+
+            <h3>Bachelor of Engineering - Information Technology</h3>
+            <div class="meta">Imperial College of Engineering &amp; Research | Pune University | 2008 – 2012</div>
+            <p style="margin: 5px 0 15px 0; font-size: 0.95rem; color: var(--text-main);">Grade: 58.83%</p>
+
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <div class="meta">Maharashtra State Board (MSBSHSE) | Science | 2006 – 2008</div>
+            <p style="margin: 5px 0 0 0; font-size: 0.95rem; color: var(--text-main);">Grade: Pass</p>
+        </section>
+
+        <section id="certifications">
+            <h2>Licenses &amp; Certifications</h2>
+
+            <h3 style="margin-top: 15px;">Diploma in Computer Software</h3>
+            <div class="meta">APTECH Computer Education</div>
+            <p style="margin: 5px 0 15px 0; font-size: 0.95rem; color: var(--text-muted);">Issued Jul 2007</p>
+
+            <h3>Diploma in Software Testing</h3>
+            <div class="meta">SEED Infotech Ltd</div>
+            <p style="margin: 5px 0 5px 0; font-size: 0.95rem; color: var(--text-muted);">Issued Feb 2014</p>
+        </section>
     </div>
 
-    <div class="proposal-sub-block" style="margin-top: 28px; border-left: 4px solid var(--primary-red);">
-      <h3 style="color: #ffffff; margin-top: 0;">MSc. Physics Dissertation Proposal</h3>
-      <p style="color:#ffffff; font-weight:600; margin-bottom:8px;">Title: Creation of Space Currency using Quantum Computing into an Integrated Reporting Framework of Accounting for the benefit of physics community</p>
-      <p style="margin-bottom:16px;">An interdisciplinary thesis proposal exploring the intersection of quantum physics computational mechanics, progressive civilization metrics, deep astrophysics object tracking datasets, and global accounting infrastructures.</p>
+    <section id="future-plans">
+        <h2>Future Plans &amp; Research Proposals</h2>
 
-      <h4 style="color:var(--primary-red); margin:15px 0 6px 0; font-size:0.95rem; text-transform:uppercase;">Key Research Framework Inquiries:</h4>
-      <ul>
-        <li>How to create a new currency using Quantum Computing, Blockchain systems, classic/modern accounting concepts, and Space resources to scale a progressive civilization?</li>
-        <li>How to utilize an Integrated Reporting Accounting Framework to deploy, maintain, and secure a new global currency ecosystem.</li>
-        <li>Classifying and evaluating remote observable spatial entities via explicit "valuable to physics" datasets to structure new financial "Asset Classes".</li>
-        <li>Formulating operational machine learning algorithms to map and compute real-time variable Appreciation and Depreciation parameters for space asset valuations.</li>
-        <li>Engineering secure Blockchain interfaces to deploy a functional, scalable Space/Quantum Currency with fixed production ceilings using Twin Prime Conjecture parameters.</li>
-      </ul>
+        <div class="proposal-sub-block">
+            <h3 style="color: #ffffff; margin-top: 0;">PhD Research &amp; Taught Topics</h3>
+            <div class="meta" style="margin-bottom: 15px;">Target Roadmap Matrix &amp; Academic Framework Focus</div>
+            <ol style="font-size: 0.95rem; padding-left: 20px; color: var(--text-muted);">
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Survival Instincts for all the Little Ones!!</strong></li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Digital Collective Consciousness</strong> — Exploration of foundational system architectures / cheat codes.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Shape of Multiverse</strong> — Bridging computational lines between quantum mechanics and general energy formulas ($E = mc^2$).</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">&#928; PeaceBlanket Hypothesis</strong> — Interactive implementation utilizing YouTube as a core platform project medium.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Collective Consciousness</strong> — Analysis of dark-side representations normalized within structural frameworks (Jungian Philosophy).</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Everything is Connected</strong> — Deep structural mapping of Epigenetics, DNA, and Ancient Cultures leading to unified Hive Mind systems.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Time Travel Dynamics</strong> — Vertical trajectories, creation vectors of artificial wormholes, CPTSD correlations, and black hole behavior.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Error Correction Coefficient Matrix</strong> — Computing the shortest localized path traveled by light and matter across deep space travel frameworks.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Eutopia Architecture</strong> — Futuristic human civilization scaling metrics tracking developmental migrations from Type 0 to Type 1 civilizations (Flintstones to Jetsons transition vectors).</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Quantum Entanglement &amp; Black Holes</strong> — Multi-system tracking mechanics.</li>
+                <li style="margin-bottom: 10px;"><strong style="color: var(--primary-red);">Universal Cache Memory Hypothesis</strong> — Latency computing metrics tracking parameters at 8.20 mins / 500 seconds scales.</li>
+            </ol>
+        </div>
 
-      <h4 style="color:var(--primary-red); margin:15px 0 6px 0; font-size:0.95rem; text-transform:uppercase;">Methodologies &amp; Applied Concept Matrix:</h4>
-      <ul style="margin-bottom:0;">
-        <li><strong>Physics &amp; Mathematical Foundations:</strong> Quantum Confusion indices, Quantum Error Correction Coefficients, Quantum Supremacy, Set Theory algorithms, and Observable Universe spatial metrics.</li>
-        <li><strong>Accounting Integration Models:</strong> Multi-tier classification system splitting discovered cosmic capital into Financial, Manufactured, Natural, Human, Social, and Intellectual categories.</li>
-        <li><strong>Core Financial Ledger Architecture:</strong> Dynamic translation protocols built alongside standard Double-entry frameworks tracking total net worth, balance sheets, assets, liabilities, and multi-market conversion wrappers (FIAT, crypto, and barter networks).</li>
-      </ul>
-    </div>
-  </section>
+        <div class="proposal-sub-block" style="margin-top: 25px;">
+            <h3 style="color: #ffffff; margin-top: 0;">MSc. Physics Dissertation Proposal</h3>
+            <p style="color:#ffffff; font-weight:600; margin-bottom:5px;">Title: Creation of Space Currency using Quantum Computing into an Integrated Reporting Framework of Accounting for the benefit of physics community</p>
+            <p style="font-size:1rem; color:var(--text-muted); margin-bottom:15px;">An interdisciplinary thesis proposal exploring the intersection of quantum physics computational mechanics, progressive civilization metrics, deep astrophysics object tracking datasets, and global accounting infrastructures.</p>
 
+            <h4 style="color:var(--primary-red); margin:15px 0 5px 0; font-size:1rem; text-transform:uppercase;">Key Research Framework Inquiries:</h4>
+            <ul style="font-size:0.95rem; padding-left:20px; margin-bottom:15px;">
+                <li>How to create a new currency using Quantum Computing, Blockchain systems, classic/modern accounting concepts, and Space resources to scale a progressive civilization?</li>
+                <li>How to utilize an Integrated Reporting Accounting Framework to deploy, maintain, and secure a new global currency ecosystem.</li>
+                <li>Classifying and evaluating remote observable spatial entities via explicit "valuable to physics" datasets to structure new financial "Asset Classes".</li>
+                <li>Formulating operational machine learning algorithms to map and compute real-time variable Appreciation and Depreciation parameters for space asset valuations.</li>
+                <li>Engineering secure Blockchain interfaces to deploy a functional, scalable Space/Quantum Currency with fixed production ceilings using Twin Prime Conjecture parameters.</li>
+            </ul>
+
+            <h4 style="color:var(--primary-red); margin:15px 0 5px 0; font-size:1rem; text-transform:uppercase;">Methodologies &amp; Applied Concept Matrix:</h4>
+            <ul style="font-size:0.95rem; padding-left:20px; margin-bottom:0;">
+                <li><strong>Physics &amp; Mathematical Foundations:</strong> Quantum Confusion indices, Quantum Error Correction Coefficients, Quantum Supremacy, Set Theory algorithms, and Observable Universe spatial metrics.</li>
+                <li><strong>Accounting Integration Models:</strong> Multi-tier classification system splitting discovered cosmic capital into Financial, Manufactured, Natural, Human, Social, and Intellectual categories.</li>
+                <li><strong>Core Financial Ledger Architecture:</strong> Dynamic translation protocols built alongside standard Double-entry frameworks tracking total net worth, balance sheets, assets, liabilities, and multi-market conversion wrappers (FIAT, crypto, and barter networks).</li>
+            </ul>
+        </div>
+    </section>
 </div>
 </body>
 </html>

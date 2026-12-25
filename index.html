@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,14 +7,14 @@
 <title>Miss. Sky Knight | Portfolio</title>
 <style>
   :root {
-    --bg-black: #0b0b0b;
-    --bg-surface: #141414;
-    --bg-card: #1a1a1a;
+    --bg-black: #0a0a0b;
+    --bg-surface: #111113;
+    --bg-card: #161619;
     --primary-red: #c1121f;
     --soft-red: #8b1e22;
     --silver-bright: #e2e2e2;
     --silver-accent: #c0c0c0;
-    --silver-muted: #8c8c8c;
+    --silver-muted: #9a9a9e;
     --border-silver: rgba(192, 192, 192, 0.22);
   }
 
@@ -30,32 +31,36 @@
     margin: 0;
     padding: 0;
     background-color: var(--bg-black);
+    background-image:
+      radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0),
+      radial-gradient(rgba(192, 192, 192, 0.03) 1px, transparent 0),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.35) 100%);
+    background-size: 24px 24px, 13px 13px, 100% 100%;
+    background-position: 0 0, 6px 7px, 0 0;
     color: var(--silver-bright);
   }
 
-  /* Container scoped to prevent platform CSS conflicts */
   .portfolio-container {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
     line-height: 1.6 !important;
     color: var(--silver-bright) !important;
-    background-color: var(--bg-black) !important;
+    background-color: transparent !important;
     max-width: 1080px;
     margin: 0 auto;
     padding: 30px 20px 60px;
     display: block !important;
   }
 
-  /* Custom Sticky Top Navigation */
   .custom-top-nav {
     position: sticky;
     top: 0;
     left: 0;
     right: 0;
-    background-color: rgba(11, 11, 11, 0.94);
+    background-color: rgba(10, 10, 11, 0.92);
     border-bottom: 1px solid var(--border-silver);
     border-top: 2px solid var(--primary-red);
     z-index: 9999;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(8px);
   }
 
@@ -86,15 +91,17 @@
     background-color: var(--primary-red);
   }
 
-  /* Hero Header with Dedicated Portrait Frame */
   .portfolio-container header {
-    background: linear-gradient(135deg, #161616 0%, #24080a 100%);
+    background:
+      radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+      linear-gradient(135deg, #121214 0%, #22080a 100%);
+    background-size: 18px 18px, 100% 100%;
     padding: 40px;
     border-radius: 10px;
     margin-bottom: 32px;
     border: 1px solid var(--border-silver);
     border-left: 5px solid var(--primary-red);
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
     scroll-margin-top: 80px;
     display: flex;
     align-items: center;
@@ -163,14 +170,15 @@
     color: #ffffff;
   }
 
-  /* Core Section Card */
   .portfolio-container section {
     background-color: var(--bg-surface);
+    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+    background-size: 20px 20px;
     padding: 32px;
     border-radius: 10px;
     margin-bottom: 30px;
     border: 1px solid var(--border-silver);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
     scroll-margin-top: 80px;
   }
 
@@ -220,7 +228,6 @@
     margin-bottom: 7px;
   }
 
-  /* Skills Grid */
   .portfolio-container .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -250,14 +257,12 @@
     color: var(--silver-muted);
   }
 
-  /* Two-Column Education / Certs Grid */
   .portfolio-container .grid-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 28px;
   }
 
-  /* Project Blocks */
   .portfolio-container .project-block {
     background-color: var(--bg-card);
     padding: 22px;
@@ -275,7 +280,6 @@
     letter-spacing: 0.3px;
   }
 
-  /* Experience / Side-Hustle Divider */
   .role-block {
     padding-bottom: 16px;
     border-bottom: 1px solid rgba(192, 192, 192, 0.12);
@@ -288,7 +292,6 @@
     padding-bottom: 0;
   }
 
-  /* Platform Links Styling */
   .link-card-layout {
     display: flex;
     gap: 24px;
@@ -327,7 +330,6 @@
     color: var(--silver-bright) !important;
   }
 
-  /* Social Layout */
   .social-media-container {
     display: flex;
     flex-direction: column;
@@ -353,7 +355,6 @@
     color: #ffffff;
   }
 
-  /* Droplet Icons */
   .droplet-wrapper {
     width: 60px;
     height: 60px;
@@ -428,7 +429,6 @@
     border-radius: 50%;
   }
 
-  /* Achievements & Photo Gallery Grid */
   .achievements-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
@@ -472,7 +472,6 @@
     flex-grow: 1;
   }
 
-  /* BIG Modular Frames Grid for PhD Proposals */
   .proposals-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
@@ -520,7 +519,6 @@
     color: var(--silver-muted);
   }
 
-  /* Sub-block inside sections */
   .proposal-sub-block {
     margin-top: 18px;
     padding: 22px;
@@ -529,7 +527,6 @@
     border: 1px solid var(--border-silver);
   }
 
-  /* Responsive Design */
   @media (max-width: 768px) {
     .portfolio-container header {
       flex-direction: column-reverse;
@@ -602,7 +599,6 @@
       <div class="hero-location">Essex, United Kingdom</div>
     </div>
     <div class="hero-photo-frame">
-      <!-- Replace the src URL below with your own hosted portrait image -->
       <img src="https://placehold.co/380x460/141414/c0c0c0?text=Add+Your+Photo" alt="Miss. Sky Knight Portrait">
     </div>
   </header>
@@ -712,18 +708,382 @@
   <section id="experience">
     <h2>Professional Experience</h2>
 
+    <!-- Implicit Conversions -->
     <div class="role-block">
-      <h3>Senior Software Tester (Contract - Remote)</h3>
-      <div class="meta">Implicit Conversions (US-Based) | April 2024 – February 2025</div>
-      <p><strong>Product:</strong> Game Porting - Legacy Sony titles to new Sony consoles &amp; Nintendo Switch</p>
+      <h3>Senior Quality Assurance (Contract - Remote)</h3>
+      <div class="meta">Implicit Conversions&trade; (United States) | Feb 2025 – Apr 2025 · 3 mos</div>
       <ul>
-        <li>Led end-to-end QA activities for console game porting projects.</li>
-        <li>Ensured quality, stability, and compliance across next-gen platforms.</li>
-        <li>Worked closely with international teams in a fully remote Agile environment.</li>
-        <li>Contract ended due to project cancellation.</li>
+        <li>Testing the games getting ported from PSP, PS1, Nintendo Switch to latest consoles using in-house emulator engines along with market ready emulators.</li>
+      </ul>
+    </div>
+
+    <!-- Career Break / MSc -->
+    <div class="role-block">
+      <h3>Career transition</h3>
+      <div class="meta">Career break | Jan 2024 – Jan 2025 · 1 yr 1 mo | Birmingham, England, United Kingdom</div>
+      <p><strong>Master of Science (MSc.) – Computer Science | Birmingham City University | Jan 2024 – Jan 2025 | UK</strong></p>
+      <p style="color: var(--silver-bright); font-weight: 600; margin-top: 8px;">Course Work:</p>
+      <ul>
+        <li>AI Fundamentals: Supervised, Unsupervised and Reinforcement Learning using Python in Google Colab</li>
+        <li>S/W Development: Python, Web development: JavaScript</li>
+        <li>S/W Analysis and design: SDLC, STLC, S/W Domains, Database development and design: RDBMS</li>
+        <li>Research and Project Management: Project management approaches like Agile, Research Techniques</li>
+        <li>Dissertation: Exploring Machine Learning approaches in Supervised Learning to solve Classification problems</li>
+      </ul>
+    </div>
+
+    <!-- Kwalee Senior -->
+    <div class="role-block">
+      <h3>Senior QA Technician</h3>
+      <div class="meta">Kwalee · Full-time (2 yrs 1 mo total) · On-site | Jan 2023 – Nov 2023 · 11 mos | Bengaluru, Karnataka, India</div>
+      <ul>
+        <li>Making sure successful projects are launched within the stipulated deadlines</li>
+        <li>Work on Agile project release models and plan QA test strategies based on ever-changing requirements</li>
+        <li>Evolve testing methods to ensure full coverage</li>
+        <li>Working on multiple projects simultaneously</li>
+        <li>Test plan creation and execution, Task allocation, Planning day to day test activities</li>
+        <li>Teaching testing processes to fellow team mates and encourage them to follow ethically correct practices.</li>
+      </ul>
+    </div>
+
+    <!-- Kwalee Junior -->
+    <div class="role-block">
+      <h3>QA Technician</h3>
+      <div class="meta">Kwalee · Full-time · On-site | Nov 2021 – Jan 2023 · 1 yr 3 mos | Bangalore</div>
+      <ul>
+        <li>Mobile Game testing : iOS and Android devices (phones and tablets)</li>
+        <li>Ad checks: Testing ads on various ad mediators n ad providers</li>
+        <li>Analytics (generating and reading) : Installs, crashes, revenue</li>
+        <li>Test case and Test Plan Execution</li>
+        <li>Exposure to all testing processes from Smoke, System to Regressions.</li>
+      </ul>
+    </div>
+
+    <!-- Elevate K-12 -->
+    <div class="role-block">
+      <h3>Senior Quality Assurance Engineer</h3>
+      <div class="meta">Elevate K-12 · Full-time · Hybrid | Jan 2020 – Oct 2020 · 10 mos | Mumbai Metropolitan Region</div>
+      <ul>
+        <li>Setup Selenium Grid Automation for Load Testing Online Sessions</li>
+        <li>Exposure to Automation of Angular Application (Protractor)</li>
+        <li>Improve QA Team productivity by optimising various QA processes</li>
+        <li>Working on Infrastructure testing (Performance, Automation)</li>
+        <li>RnD and implementation of Video conferencing tools (TestRTC)</li>
+      </ul>
+    </div>
+
+    <!-- Webonise -->
+    <div class="role-block">
+      <h3>Senior Executive Quality Assurance</h3>
+      <div class="meta">Webonise · Full-time · Hybrid | Jan 2017 – Nov 2019 · 2 yrs 11 mos | Pune District, Maharashtra, India</div>
+      <ul>
+        <li>Specializing in Manual testing which includes Regression and retest, Functionality, UAT, UI, System and Integration Testing, Smoke as well as Sanity testing</li>
+        <li>Hands on experience in SDLC and STLC in Agile Environment</li>
+        <li>Exposure to Automation (Selenium with Java, TestNG and Jenkins)</li>
+        <li>Performance testing (Jmeter, Blazemeter and Jenkins)</li>
+        <li>Database Testing (Creating Data sets, using concepts of class partitioning)</li>
+        <li>Frequently performed cross browser, responsive and client side performance testing.</li>
+      </ul>
+    </div>
+
+    <!-- Ubisoft -->
+    <div class="role-block">
+      <h3>Junior Game Tester</h3>
+      <div class="meta">Ubisoft · Full-time · On-site | Mar 2014 – Jan 2017 · 2 yrs 11 mos | Pune/Pimpri-Chinchwad Area</div>
+      <ul>
+        <li>Study game design documents and prepare presentations</li>
+        <li>Conduct sessions to explain them to team members.</li>
+        <li>Creating and executing test plans and test cases.</li>
+        <li>Task distribution and handling with reports creation</li>
+        <li>Multitasking on projects and test processes</li>
+        <li>Training and mentoring new Joiners</li>
+      </ul>
+    </div>
+
+    <!-- Convergys -->
+    <div class="role-block">
+      <h3>Technical Support Engineer</h3>
+      <div class="meta">Convergys India Services Private Limited, Pune · Full-time · On-site | Apr 2013 – Nov 2013 · 8 mos | Pune Division, Maharashtra, India</div>
+      <ul>
+        <li>Process: Microsoft Office 365 Inbound Calling to resolve issues related to Outlook and Office 365.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="side-hustles">
+    <h2>Part-Time Work &amp; Side-Hustles</h2>
+
+    <div class="role-block">
+      <h3>Housekeeper</h3>
+      <div class="meta">Park Holidays UK · Contract | Jul 2026 – Sep 2026 · 3 mos | United Kingdom · On-site</div>
+      <ul>
+        <li>Hoover, dusting, mopping, dishes, laundry, ironing, spiderwebs, deep clean, and commercial space and equipment cleaning.</li>
       </ul>
     </div>
 
     <div class="role-block">
-      <h3>Senior QA Technician</h3>
-      <div class="
+      <h3>Cleaner</h3>
+      <div class="meta">Jenzo Cleaning Services · Part-time | Jun 2026 – Jul 2026 · 2 mos | Essex, England, United Kingdom · On-site</div>
+      <p><strong>Home Cleaning Services</strong></p>
+      <ul>
+        <li>Builders clean, residential and commercial space cleaning, hotels and motels, hoovering, mopping, dusting, dishes, and closets.</li>
+      </ul>
+    </div>
+
+    <div class="role-block">
+      <h3>Fashion Model</h3>
+      <div class="meta">Freelance | May 2024 – Present | Essex, England</div>
+      <ul>
+        <li>Participated in dynamic runway projects, live studio sessions, and commercial brand exhibitions.</li>
+        <li>Modeled diverse style segments including high-fashion apparel, modern collections, and specialized garments (e.g., silk and chiffon fashion workshops).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Detailed Projects Summary</h2>
+
+    <div class="project-block">
+      <h3>Selenium Automation Setup for Functionality</h3>
+      <div class="meta">Associated with Elevate K-12 | Mar 2020 – Sep 2020</div>
+      <ul>
+        <li>Created a structured framework for functionality-based automation test cases.</li>
+        <li>Worked directly on the recovery and maintenance of existing automation scripts.</li>
+        <li>Set up a comprehensive, end-to-end automation process designed to be utilized efficiently by the entire QA team.</li>
+        <li>Led training and mentoring activities for team members regarding functional web automation using Selenium with Java.</li>
+      </ul>
+      <div class="project-skills">Skills: Test Cases, Automation Testing, Selenium, Java, Mentoring</div>
+    </div>
+
+    <div class="project-block">
+      <h3>Selenium Grid Project Setup for Load Testing</h3>
+      <div class="meta">Associated with Elevate K-12 | Jan 2020 – Mar 2020</div>
+      <ul>
+        <li>Worked on setting up complex load testing automation designed to handle and host multiple concurrent conferences at once.</li>
+        <li>Deeply involved in initial project framework design, coding, script recovery, and final suite execution.</li>
+        <li>Updated core code blocks to ensure seamless Selenium grid integration with Azure Virtual Machines.</li>
+        <li>Explored and validated aspects of grid setups to reliably run simulated live conferences continuously for 1 hour.</li>
+      </ul>
+      <div class="project-skills">Skills: Load Testing, Selenium Grid, Azure VMs, Framework Design, Coding</div>
+    </div>
+
+    <div class="project-block">
+      <h3>Process Management</h3>
+      <div class="meta">Associated with Webonise | Jan 2017 – Oct 2019</div>
+      <ul>
+        <li>Managed end-to-end testing and complex production deployments as the sole QA engineer on a core LMS Web Application.</li>
+        <li>Organized critical non-functional testing cycles (Performance and Security tests) whenever required, coordinating seamlessly with dev-ops and engineering teams.</li>
+        <li>Initiated and established various structural processes in documentation, creating updated bug writing standards, detailed test plans, and clear report templates for other QA members to refer to.</li>
+      </ul>
+      <div class="project-skills">Skills: Process Optimization, Agile Methodologies, Non-Functional Testing, Teamwork</div>
+    </div>
+
+    <div class="project-block">
+      <h3>Infrastructure Migration</h3>
+      <div class="meta">Associated with Webonise | Jan 2018 – Jan 2018</div>
+      <ul>
+        <li>Researched and validated various AWS cloud services and cloud load balancers specifically for target testing purposes.</li>
+        <li>Performed deep Load and Stress tests utilizing JMeter integrated with Jenkins as the automated job scheduler.</li>
+        <li>Worked with advanced security testing tools like Burp Suite and OWASP Zap for basic traffic monitoring and network port scans.</li>
+        <li>Multitasked efficiently between functional validation and non-functional testing areas within stipulated tight timeframes, successfully delivering the new infrastructure migration layout.</li>
+      </ul>
+      <div class="project-skills">Skills: AWS, JMeter, Jenkins, Burp Suite, OWASP Zap, Security Testing, Stress Testing</div>
+    </div>
+
+    <div class="project-block">
+      <h3>Team Management</h3>
+      <div class="meta">Associated with Ubisoft | Dec 2014 – Jan 2017</div>
+      <ul>
+        <li>Managed daily task distribution and cross-functional resource management throughout the full development lifecycle of various AAA projects.</li>
+        <li>Led creation and execution workflows for master Test Plans, deep Test Cases, and sweeping Regression sweeps.</li>
+        <li>Collaborated directly on complex multiplayer tests and drove other team bonding activities, which included building presentations to explain design documents to team members.</li>
+        <li>Communicated fluidly with core developers and designers via video/conference calls, emails, and internal chats regarding project requirements.</li>
+      </ul>
+      <div class="project-skills">Skills: Teamwork, Team Leadership, Task Allocation, Resource Management, Test Planning</div>
+    </div>
+
+    <div class="project-block">
+      <h3>Training and Mentoring Activities</h3>
+      <div class="meta">Associated with Ubisoft | Aug 2015 – Jan 2017</div>
+      <ul>
+        <li>Conducted regular, structured training batches for onboarding new internal QA joiners.</li>
+        <li>Provided deep-dive training for basic game dynamics, engine behaviors, and explicit types of testing methodologies used.</li>
+        <li>Taught trainees the advanced use of Jira bug-bases, including tracking, creating, isolating issues, managing bug lifecycles, and parsing critical testing terminologies (Severity, Probability, Priorities, etc.).</li>
+      </ul>
+      <div class="project-skills">Skills: Mentoring, Technical Training, Jira, Defect Lifecycle, Game Dynamics</div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements, Publications &amp; Photo Gallery</h2>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-img-wrapper">
+          <img src="https://placehold.co/600x400/141414/c0c0c0?text=MobyGames+Photo" alt="MobyGames Profile - Komal Khandetod">
+        </div>
+        <div class="achievement-content">
+          <p><strong>Industry Profile Feature:</strong> Officially credited professional on <strong>MobyGames</strong>, validating hands-on engineering contributions to several major commercial PC and Console releases.</p>
+        </div>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-img-wrapper">
+          <img src="https://placehold.co/600x400/141414/c0c0c0?text=Kwalee+QA+Photo" alt="The Kwalee Blog - Celebrating QA">
+        </div>
+        <div class="achievement-content">
+          <p><strong>Corporate Blog Highlight:</strong> Featured in <em>The Kwalee Blog ("Celebrating QA: The Heroes in the Shadows")</em>, detailing the technical day-to-day role and contribution toward chart-topping mobile and cross-platform games.</p>
+        </div>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-img-wrapper">
+          <img src="https://placehold.co/600x400/141414/c0c0c0?text=TOEFL+Photo" alt="TOEFL Score Report">
+        </div>
+        <div class="achievement-content">
+          <p><strong>Language Proficiency Certification:</strong> Obtained a verified <strong>TOEFL iBT Score of 86/120</strong> (Reading: 19, Listening: 24, Speaking: 23, Writing: 20) confirming excellent professional English communication.</p>
+        </div>
+      </div>
+
+      <div class="achievement-card">
+        <div class="achievement-img-wrapper">
+          <img src="https://placehold.co/600x400/141414/c0c0c0?text=Runway+Model+Photo" alt="Fashion Model Runway Exhibit">
+        </div>
+        <div class="achievement-content">
+          <p><strong>Creative Milestones:</strong> Acted as a live runway fashion model presenting custom pieces for designers at the <em>Colchester Arts Centre</em> exhibition event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-2" id="education">
+    <section>
+      <h2>Education</h2>
+      <h3>Master of Computer Science</h3>
+      <div class="meta">Birmingham City University | Jan 2024 – Jan 2025</div>
+      <p style="color: var(--silver-bright);">Grade: Pass [2:2]</p>
+
+      <h3>Bachelor of Engineering - Information Technology</h3>
+      <div class="meta">Imperial College of Engineering &amp; Research | Pune University | 2008 – 2012</div>
+      <p style="color: var(--silver-bright);">Grade: 58.83%</p>
+
+      <h3>Higher Secondary Certificate (HSC)</h3>
+      <div class="meta">Maharashtra State Board (MSBSHSE) | Science | 2006 – 2008</div>
+      <p style="color: var(--silver-bright);">Grade: Pass</p>
+    </section>
+
+    <section id="certifications">
+      <h2>Licenses &amp; Certifications</h2>
+      <h3>Diploma in Computer Software</h3>
+      <div class="meta">APTECH Computer Education</div>
+      <p>Issued Jul 2007</p>
+
+      <h3>Diploma in Software Testing</h3>
+      <div class="meta">SEED Infotech Ltd</div>
+      <p>Issued Feb 2014</p>
+    </section>
+  </div>
+
+  <section id="future-plans">
+    <h2>Future Plans &amp; PhD Research Proposals</h2>
+    <p style="margin-bottom: 10px; color: var(--silver-accent);">Target Roadmap Matrix &amp; Academic Framework Focus</p>
+
+    <div class="proposals-grid">
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 01</span>
+        <h4>Survival Instincts for all the Little Ones!!</h4>
+        <p>Core research topic placeholder — add abstract or framework notes here.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 02</span>
+        <h4>Digital Collective Consciousness</h4>
+        <p>Exploration of foundational system architectures and cheat codes.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 03</span>
+        <h4>Shape of Multiverse</h4>
+        <p>Bridging computational lines between quantum mechanics and general energy formulas (E = mc<sup>2</sup>).</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 04</span>
+        <h4>&#928; PeaceBlanket Hypothesis</h4>
+        <p>Interactive implementation utilizing YouTube as a core platform project medium.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 05</span>
+        <h4>Collective Consciousness</h4>
+        <p>Analysis of dark-side representations normalized within structural frameworks (Jungian Philosophy).</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 06</span>
+        <h4>Everything is Connected</h4>
+        <p>Deep structural mapping of Epigenetics, DNA, and Ancient Cultures leading to unified Hive Mind systems.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 07</span>
+        <h4>Time Travel Dynamics</h4>
+        <p>Vertical trajectories, creation vectors of artificial wormholes, CPTSD correlations, and black hole behavior.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 08</span>
+        <h4>Error Correction Coefficient Matrix</h4>
+        <p>Computing the shortest localized path traveled by light and matter across deep space travel frameworks.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 09</span>
+        <h4>Eutopia Architecture</h4>
+        <p>Futuristic human civilization scaling metrics tracking developmental migrations from Type 0 to Type 1 civilizations.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 10</span>
+        <h4>Quantum Entanglement &amp; Black Holes</h4>
+        <p>Multi-system tracking mechanics and theoretical interaction modeling.</p>
+      </div>
+
+      <div class="proposal-card">
+        <span class="proposal-num">Proposal 11</span>
+        <h4>Universal Cache Memory Hypothesis</h4>
+        <p>Latency computing metrics tracking parameters at 8.20 mins / 500 seconds scales.</p>
+      </div>
+
+      <div class="proposal-card" style="border-style: dashed; border-top-style: solid;">
+        <span class="proposal-num">Proposal 12</span>
+        <h4>Open Slot / Upcoming Proposal</h4>
+        <p>Reserved frame for your 12th PhD research topic or dissertation concept.</p>
+      </div>
+    </div>
+
+    <div class="proposal-sub-block" style="margin-top: 28px; border-left: 4px solid var(--primary-red);">
+      <h3 style="color: #ffffff; margin-top: 0;">MSc. Physics Dissertation Proposal</h3>
+      <p style="color:#ffffff; font-weight:600; margin-bottom:8px;">Title: Creation of Space Currency using Quantum Computing into an Integrated Reporting Framework of Accounting for the benefit of physics community</p>
+      <p style="margin-bottom:16px;">An interdisciplinary thesis proposal exploring the intersection of quantum physics computational mechanics, progressive civilization metrics, deep astrophysics object tracking datasets, and global accounting infrastructures.</p>
+
+      <h4 style="color:var(--primary-red); margin:15px 0 6px 0; font-size:0.95rem; text-transform:uppercase;">Key Research Framework Inquiries:</h4>
+      <ul>
+        <li>How to create a new currency using Quantum Computing, Blockchain systems, classic/modern accounting concepts, and Space resources to scale a progressive civilization?</li>
+        <li>How to utilize an Integrated Reporting Accounting Framework to deploy, maintain, and secure a new global currency ecosystem.</li>
+        <li>Classifying and evaluating remote observable spatial entities via explicit "valuable to physics" datasets to structure new financial "Asset Classes".</li>
+        <li>Formulating operational machine learning algorithms to map and compute real-time variable Appreciation and Depreciation parameters for space asset valuations.</li>
+        <li>Engineering secure Blockchain interfaces to deploy a functional, scalable Space/Quantum Currency with fixed production ceilings using Twin Prime Conjecture parameters.</li>
+      </ul>
+
+      <h4 style="color:var(--primary-red); margin:15px 0 6px 0; font-size:0.95rem; text-transform:uppercase;">Methodologies &amp; Applied Concept Matrix:</h4>
+      <ul style="margin-bottom:0;">
+        <li><strong>Physics &amp; Mathematical Foundations:</strong> Quantum Confusion indices, Quantum Error Correction Coefficients, Quantum Supremacy, Set Theory algorithms, and Observable Universe spatial metrics.</li>
+        <li><strong>Accounting Integration Models:</strong> Multi-tier classification system splitting discovered cosmic capital into Financial, Manufactured, Natural, Human, Social, and Intellectual categories.</li>
+        <li><strong>Core Financial Ledger Architecture:</strong> Dynamic translation protocols built alongside standard Double-entry frameworks tracking total net worth, balance sheets, assets, liabilities, and multi-market conversion wrappers (FIAT, crypto, and barter networks).</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
